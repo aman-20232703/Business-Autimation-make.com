@@ -135,16 +135,11 @@ The generated response is sent back to the customer through Gmail without manual
 
 ---
 
----
-
 # 📸 Workflow Screenshot
 
-> Replace this section with your workflow image.
+<img width="1732" height="857" alt="Screenshot 2026-07-18 143734" src="https://github.com/user-attachments/assets/da29e3e0-b675-4869-9e2a-723dad97e7db" />
 
-```
-<img width="1732" height="857" alt="Screenshot 2026-07-18 143734" src="https://github.com/user-attachments/assets/795a31ad-e33b-4a62-9490-10d988dbaccc" />
 
-```
 
 ---
 

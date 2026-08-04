@@ -182,20 +182,20 @@ The Customer Complaint & Feedback Automation System is designed to simplify the 
 
 The following services are required:
 
-Google Account
-Google Forms
-Google Sheets
-Zapier Account
-Gmail Account
-Internet Connection
+- Google Account
+- Google Forms
+- Google Sheets
+- Zapier Account
+- Gmail Account
+- Internet Connection
 
 ## Modules
 
 The system contains three modules:
 
-Billing Complaint
-Product Complaint
-Customer Feedback
+- Billing Complaint
+- Product Complaint
+- Customer Feedback
 
 ## How to Use the System
 ### Step 1: Open the Google Form
@@ -208,34 +208,34 @@ The customer will see different sections depending on their requirement.
 
 Enter:
 
-Customer Name
-Customer Email
-Customer ID
+- Customer Name
+- Customer Email
+- Customer ID
 
 ### Step 3: Select Category
 
 Choose one option:
 
-Billing Complaint
-Product Complaint
-Feedback / Suggestion
+- Billing Complaint
+- Product Complaint
+- Feedback / Suggestion
 
 ### Step 4: Enter Details
 Billing Complaint
 
 Provide
 
-Billing Account Type
-Billing Account Number
-Complaint Description
-Product Complaint
+- Billing Account Type
+- Billing Account Number
+- Complaint Description
+- Product Complaint
 
 Provide
 
-Product Name
-Product Type
-Complaint Description
-Feedback
+- Product Name
+- Product Type
+- Complaint Description
+- Feedback
 
 Provide
 

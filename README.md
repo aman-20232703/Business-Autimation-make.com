@@ -135,26 +135,6 @@ The generated response is sent back to the customer through Gmail without manual
 
 ---
 
-# 📂 Repository Structure
-
-```
-AI-Gmail-Business-Automation/
-│
-├── README.md
-├── workflow/
-│   └── make-scenario.json
-│
-├── screenshots/
-│   ├── workflow.png
-│   ├── architecture.png
-│   └── demo.gif
-│
-├── docs/
-│   └── workflow-guide.pdf
-│
-└── assets/
-```
-
 ---
 
 # 📸 Workflow Screenshot
@@ -162,7 +142,8 @@ AI-Gmail-Business-Automation/
 > Replace this section with your workflow image.
 
 ```
-screenshots/workflow.png
+<img width="1732" height="857" alt="Screenshot 2026-07-18 143734" src="https://github.com/user-attachments/assets/795a31ad-e33b-4a62-9490-10d988dbaccc" />
+
 ```
 
 ---

@@ -168,6 +168,119 @@ Before running the workflow, ensure you have:
 - Google Workspace (optional)
 
 ---
+# User Manual
+## Customer Complaint & Feedback Automation System
+### Version
+
+1.0
+
+### Purpose
+
+The Customer Complaint & Feedback Automation System is designed to simplify the process of collecting customer complaints and feedback. The system automatically stores submissions, sends acknowledgment emails, and helps businesses respond to customers efficiently.
+
+## System Requirements
+
+The following services are required:
+
+Google Account
+Google Forms
+Google Sheets
+Zapier Account
+Gmail Account
+Internet Connection
+
+## Modules
+
+The system contains three modules:
+
+Billing Complaint
+Product Complaint
+Customer Feedback
+
+## How to Use the System
+### Step 1: Open the Google Form
+
+Open the customer support Google Form.
+
+The customer will see different sections depending on their requirement.
+
+### Step 2: Fill Customer Details
+
+Enter:
+
+Customer Name
+Customer Email
+Customer ID
+
+### Step 3: Select Category
+
+Choose one option:
+
+Billing Complaint
+Product Complaint
+Feedback / Suggestion
+
+### Step 4: Enter Details
+Billing Complaint
+
+Provide
+
+Billing Account Type
+Billing Account Number
+Complaint Description
+Product Complaint
+
+Provide
+
+Product Name
+Product Type
+Complaint Description
+Feedback
+
+Provide
+
+Feedback or Suggestion
+
+### Step 5: Submit Form
+
+Click
+
+Submit
+
+The automation starts automatically.
+
+---
+
+## What Happens After Submission?
+Step 1
+
+Google Forms stores the response in Google Sheets automatically.
+
+↓
+
+Step 2
+
+Zapier detects a new row in Google Sheets.
+
+↓
+
+Step 3
+
+Zapier checks which section the customer submitted.
+
+↓
+
+Step 4
+
+Zapier sends an acknowledgment email.
+
+↓
+
+Step 5
+
+Customer receives confirmation.
+
+---
 
 # 🚀 Setup
 
@@ -245,40 +358,3 @@ Customer Email
 - No API keys stored in the repository.
 - Use Make.com Connections for secure authentication.
 - Store secrets using environment variables where applicable.
-
----
-
-# 👨‍💻 Author
-
-**Aman Kumar**
-
-AI & Machine Learning Enthusiast
-
-### Interests
-
-- AI Automation
-- AI Agents
-- Workflow Automation
-- Google Gemini
-- Make.com
-- No-Code Development
-- Prompt Engineering
-- Business Process Automation
-
-🌐 Portfolio
-
-https://myportfolio-fmsx.vercel.app/
-
----
-
-# ⭐ Support
-
-If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
-
-It motivates future development and improvements.
-
----
-
-# 📜 License
-
-This project is licensed under the **MIT License**.
